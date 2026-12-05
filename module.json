@@ -1,0 +1,43 @@
+{
+  "authors": [
+    {
+      "name": "Yob Warz",
+      "url": "https://github.com/yobwarz",
+      "email": "torredomagoy1@gmail.com",
+      "patreon": "https://www.patreon.com/c/EntrePlanos",
+      "discord": "yobwarz#2320"
+    }
+  ],
+  "license": "https://github.com/yobwarz/Dark-Blood-RPG-Modo-de-Sobrevivencia/blob/main/LICENSE",
+  "readme": "https://github.com/yobwarz/Dark-Blood-RPG-Modo-de-Sobrevivencia/blob/main/README.md",
+  "bugs": "https://github.com/yobwarz/Dark-Blood-RPG-Modo-de-Sobrevivencia/issues",
+  "changelog": "https://github.com/yobwarz/Dark-Blood-RPG-Modo-de-Sobrevivencia/releases",
+  "id": "sangue-escuro-sobrevivencia",
+  "title": "Sangue Escuro RPG: Modo de Sobrevivência",
+  "description": "Painel do grupo, HUD de necessidades e marcadores personalizados integrados às regras de sobrevivência do Sangue Escuro.",
+  "version": "0.1.1",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/survival.css"
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "sangue-escuro",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.8.23"
+        }
+      }
+    ]
+  },
+  "url": "https://github.com/yobwarz/Dark-Blood-RPG-Modo-de-Sobrevivencia",
+  "manifest": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-Modo-de-Sobrevivencia/main/module.json",
+  "download": "https://raw.githubusercontent.com/yobwarz/Dark-Blood-RPG-Modo-de-Sobrevivencia/v0.1.1/dist/sangue-escuro-sobrevivencia.zip"
+}
